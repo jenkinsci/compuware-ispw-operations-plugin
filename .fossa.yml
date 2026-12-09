@@ -10,7 +10,7 @@ project:
   url: https://github.com/jenkinsci/compuware-ispw-operations-plugin
   releaseGroup:
     name: AMI-DevX-Code-Pipeline
-    release: "2.4.3"
+    release: "26.3.01"
 
 targets:
   only:
